@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <title>BlueTube — Tonton video favoritmu</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuToggle" aria-label="Buka menu">☰</button>
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>Blue<span class="brand-accent">Tube</span></span></a>
+    <form class="search" id="searchForm" role="search">
+      <input id="searchInput" type="search" placeholder="Telusuri video..." aria-label="Telusuri video">
+      <button type="submit" aria-label="Cari">⌕</button>
+    </form>
+    <a class="admin-link" href="README.md" title="Panduan admin">Panduan</a>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <a class="side-link active" href="index.html"><span>⌂</span> Beranda</a>
+    <a class="side-link" href="#latest"><span>▶</span> Video terbaru</a>
+    <div class="side-divider"></div>
+    <p class="side-heading">JELAJAHI</p>
+    <div id="categoryLinks"></div>
+    <div class="sidebar-note">BlueTube<br><small>Tempat menonton video favoritmu.</small></div>
+  </aside>
+
+  <main class="main-content">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">SELAMAT DATANG DI</p>
+        <h1>Temukan video <span>favoritmu.</span></h1>
+        <p class="welcome-copy">Jelajahi koleksi video pilihan di BlueTube.</p>
+      </div>
+      <div class="welcome-mark">▶</div>
+    </section>
+    <nav class="chips" id="categoryChips" aria-label="Kategori"></nav>
+    <section id="latest">
+      <div class="section-heading">
+        <div><p class="eyebrow">KOLEKSI PILIHAN</p><h2 id="sectionTitle">Video untuk kamu</h2></div>
+        <span class="video-count" id="videoCount"></span>
+      </div>
+      <div class="video-grid" id="videoGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <div>⌕</div><h3>Video tidak ditemukan</h3><p>Coba kata kunci atau kategori lain.</p>
+      </div>
+    </section>
+    <footer>© <span id="year"></span> BlueTube. Hanya bagikan video yang kamu miliki atau berhak untuk dipublikasikan.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <title>Putar video — BlueTube</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="watch-page">
+  <header class="topbar">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>Blue<span class="brand-accent">Tube</span></span></a>
+    <a class="back-link" href="index.html">← Kembali ke beranda</a>
+  </header>
+  <main class="watch-layout">
+    <section class="player-column">
+      <div class="player-frame" id="playerFrame">
+        <div class="player-placeholder"><span>▶</span><p>Video akan tampil di sini</p></div>
+      </div>
+      <h1 id="videoTitle">Memuat video...</h1>
+      <div class="watch-meta" id="videoMeta"></div>
+      <p class="description" id="videoDescription"></p>
+    </section>
+    <aside class="recommend-column">
+      <h2>Video lainnya</h2>
+      <div id="recommendations" class="recommend-list"></div>
+    </aside>
+  </main>
+  <script src="watch.js"></script>
+</body>
+</html>
