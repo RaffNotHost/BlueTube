@@ -1,1 +1,41 @@
-
+[
+  {
+    "id": "contoh-1",
+    "title": "Contoh video pertama",
+    "channel": "BlueTube Studio",
+    "category": "Hiburan",
+    "duration": "00:00",
+    "views": "Video contoh",
+    "date": "Demo",
+    "thumbnail": "https://placehold.co/640x360/102945/9bdcff?text=Video+Pertama",
+    "videoUrl": "",
+    "embedUrl": "",
+    "description": "Ini adalah data contoh. Ganti judul, thumbnail, dan URL video dengan konten yang kamu punya atau berhak publikasikan."
+  },
+  {
+    "id": "contoh-2",
+    "title": "Contoh video kedua",
+    "channel": "BlueTube Studio",
+    "category": "Edukasi",
+    "duration": "00:00",
+    "views": "Video contoh",
+    "date": "Demo",
+    "thumbnail": "https://placehold.co/640x360/12395a/9bdcff?text=Video+Kedua",
+    "videoUrl": "",
+    "embedUrl": "",
+    "description": "Tambahkan deskripsi video di bagian ini."
+  },
+  {
+    "id": "contoh-3",
+    "title": "Contoh video ketiga",
+    "channel": "BlueTube Studio",
+    "category": "Teknologi",
+    "duration": "00:00",
+    "views": "Video contoh",
+    "date": "Demo",
+    "thumbnail": "https://placehold.co/640x360/17466b/9bdcff?text=Video+Ketiga",
+    "videoUrl": "",
+    "embedUrl": "",
+    "description": "Kamu bisa menambahkan video sebanyak yang diperlukan dengan mengikuti format JSON."
+  }
+]
